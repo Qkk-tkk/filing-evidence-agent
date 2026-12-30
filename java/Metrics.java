@@ -8,7 +8,7 @@ public class Metrics {
         var totals = new HashMap<String, int[]>();
         for (String line : lines.subList(1, lines.size())) {
             String[] cells = line.split(",");
-            if (cells.length != 7) throw new IllegalArgumentException(line);
+            if (cells.length != 6) throw new IllegalArgumentException(line);
             String key = cells[0] + "/" + cells[1] + "/" + cells[2];
             int n = Integer.parseInt(cells[3]);
             int correct = Integer.parseInt(cells[4]);
